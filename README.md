@@ -8,7 +8,9 @@ The project is designed as an academic prototype for **Bhubaneswar and the wider
 
 ---
 
-## Link: https://lnkd.in/dUF-NHKu
+## Link: 
+https://lnkd.in/dUF-NHKu
+
 
 ## 📌 Project Overview
 
